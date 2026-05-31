@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>HSpermanent studio</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+/* НЕОН */
+.neon {
+  text-shadow:
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #fff,
+    0 0 40px #fff;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 80px 20px;
+  border-bottom: 1px solid #222;
+}
+
+header h1 {
+  font-size: 42px;
+  margin: 0;
+}
+
+header p {
+  margin-top: 10px;
+  color: #bbb;
+}
+
+/* КНОПКИ */
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 22px;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #000;
+  box-shadow: 0 0 15px #fff;
+}
+
+/* СЕКЦИИ */
+section {
+  padding: 50px 20px;
+  max-width: 1000px;
+  margin: auto;
+  border-bottom: 1px solid #111;
+}
+
+h2 {
+  text-align: center;
+}
+
+/* СЕТКА УСЛУГ */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+/* КАРТОЧКИ */
+.card {
+  background: #0a0a0a;
+  border: 1px solid #333;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.card p {
+  margin-top: 10px;
+  color: #ccc;
+}
+
+/* ЭФФЕКТ */
+.card:hover {
+  transform: translateY(-6px);
+  border: 1px solid #fff;
+  box-shadow: 0 0 15px #fff;
+}
+
+/* ОПИСАНИЕ */
+.text {
+  text-align: center;
+  color: #bbb;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* КОНТАКТЫ */
+.social {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.social a {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 18px;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  background: #fff;
+  color: #000;
+  box-shadow: 0 0 15px #fff;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1 class="neon">HSpermanent studio</h1>
+  <p>Студия перманентного макияжа премиум уровня</p>
+
+  <a class="btn" href="https://wa.me/7XXXXXXXXXX" target="_blank">WhatsApp</a>
+  <a class="btn" href="https://instagram.com/yourpage" target="_blank">Instagram</a>
+</header>
+
+<section>
+  <h2 class="neon">Услуги и цены</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Перманент губ</h3>
+      <p>10 000 ₽</p>
+    </div>
+
+    <div class="card">
+      <h3>Перманент бровей</h3>
+      <p>10 000 ₽</p>
+    </div>
+
+    <div class="card">
+      <h3>Перманент век</h3>
+      <p>8 000 ₽</p>
+    </div>
+
+    <div class="card">
+      <h3>Камуфляж рубцов</h3>
+      <p>от 3 000 ₽</p>
+    </div>
+
+    <div class="card">
+      <h3>Удаление старого перманента</h3>
+      <p>от 10 000 ₽</p>
+    </div>
+
+    <div class="card">
+      <h3>Мини-тату</h3>
+      <p>от 3 500 ₽</p>
+    </div>
+
+    <div class="card">
+      <h3>Волосковая техника бровей</h3>
+      <p>от 10 000 ₽</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2 class="neon">О студии</h2>
+  <p class="text">
+    HSpermanent studio — студия перманентного макияжа, где создаётся естественный и аккуратный результат.
+    Индивидуальный подбор формы, цвета и техники под каждого клиента.
+  </p>
+</section>
+
+<section>
+  <h2 class="neon">Контакты</h2>
+
+  <div class="social">
+    <a href="https://wa.me/7XXXXXXXXXX" target="_blank">WhatsApp</a>
+    <a href="https://instagram.com/yourpage" target="_blank">Instagram</a>
+  </div>
+</section>
+
+<footer>
+  © HSpermanent studio
+</footer>
+
+</body>
+</html>
